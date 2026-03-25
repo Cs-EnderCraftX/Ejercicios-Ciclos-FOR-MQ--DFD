@@ -1,0 +1,64 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+6
+2
+12
+Total_Ventas
+1
+0
+8
+Contador
+1
+0
+4
+1
+43
+'Ingrese la cantidad de ventas a registrar'
+5
+1
+1
+n
+9
+1
+12
+Contador < n
+4
+1
+55
+'Ingrese el valor de la venta ', (contador + 1) , ': $'
+5
+1
+5
+venta
+6
+2
+12
+Total_Ventas
+20
+Total_Ventas + venta
+8
+contador
+12
+contador + 1
+11
+4
+1
+32
+'Resumen de ventas de la semana'
+4
+1
+44
+'Cantidad de ventas realizadas: ' , Contador
+4
+1
+44
+'Total Acomulado de ventas: $', Total_Ventas
+4
+1
+47
+'Promedio por venta: $' , Total_Ventas/Contador
+1

@@ -1,0 +1,47 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+61
+'Porfavor ingrese un numero para ver su tabla de multiplicar'
+5
+1
+6
+numero
+4
+1
+23
+'Tabla del ',numero,':'
+8
+1
+1
+i
+1
+1
+1
+1
+2
+10
+1
+1
+1
+6
+1
+9
+resultado
+8
+numero*i
+4
+1
+28
+numero, 'x',i,'=', resultado
+10
+4
+1
+16
+'Tabla Completa'
+1
